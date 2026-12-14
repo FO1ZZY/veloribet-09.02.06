@@ -86,7 +86,7 @@ chmod +x scripts/check_stand.sh
 
 <div align="center">
 
-**© 2026 · prod. by [МАМИЙ](https://github.com/FO1ZZY) · [https://veloribet.online](https://veloribet.online)**
+**© 2026 · prod. by [МАМИЙ](https://t.me/TheFOLZZY) · [https://veloribet.online](https://veloribet.online)**
 
 *Если платформа помогла в подготовке к экзамену 09.02.06 — поставь ⭐ репозиторию!*
 
